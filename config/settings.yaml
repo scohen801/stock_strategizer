@@ -1,0 +1,24 @@
+paths:
+  data_dir: data
+  cache_dir: data/cache
+  runs_dir: data/runs
+  prices_db: data/cache/prices.sqlite
+
+defaults:
+  starting_capital: 10000.0
+  cadence: weekly         # weekly | daily
+  default_ticker: AAPL
+  default_start: "2022-01-01"
+  default_end: "2024-01-01"
+  trading_days_per_year: 252
+
+execution:
+  fill_model: next_open   # decisions on day D fill at open of day D+1
+  commission_per_trade: 0.0
+  slippage_bps: 0.0
+
+dry_run: false            # M2+: when true, llm cache miss raises instead of calling API
+
+logging:
+  level: INFO             # DEBUG | INFO | WARNING | ERROR
+  console: true

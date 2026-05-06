@@ -1,0 +1,7 @@
+On Position Sizing as Risk Management
+
+The single most underrated decision in investing is not what to buy, but how much to buy. Two investors with the same view on the same stock will have radically different outcomes if one sizes at 30% of the portfolio and the other at 5%. The first will outperform in the good case and be ruined in the bad case; the second will participate in the upside without being destroyed in the downside.
+
+Our default position size is small — typically 20-50% of available cash on any one buy decision — and we add only after the position has proven itself. We do not "go all in" on a single thesis, no matter how attractive it appears. The cost of being slightly wrong about size is far greater than the cost of being slightly wrong about timing.
+
+When volatility expands, we trim. When the trend weakens but the thesis is still intact, we size down to a level we are comfortable holding through deeper drawdowns. The portfolio is a continuous balancing act between conviction and risk, and discipline at the position-sizing level is what separates the investors who compound for decades from the ones who get blown up in a single bad regime.

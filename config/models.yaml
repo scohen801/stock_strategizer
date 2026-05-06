@@ -1,0 +1,18 @@
+# Role -> OpenAI model. Flip any role to gpt-4o to upgrade quality.
+# No code change required; LLMClient reads this at request time.
+roles:
+  persona:     gpt-4o-mini
+  judge:       gpt-4o-mini
+  debate:      gpt-4o-mini
+  synthesis:   gpt-4o-mini
+  broadcaster: gpt-4o-mini
+  tts:         tts-1
+
+# Default sampling parameters per role. temperature=0 + seed makes output
+# near-deterministic; the prompt-hash cache makes reruns fully deterministic.
+sampling:
+  persona:     { temperature: 0.0, seed: 7 }
+  judge:       { temperature: 0.0, seed: 7 }
+  debate:      { temperature: 0.4, seed: 7 }
+  synthesis:   { temperature: 0.2, seed: 7 }
+  broadcaster: { temperature: 0.7, seed: 7 }

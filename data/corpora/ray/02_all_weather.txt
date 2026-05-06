@@ -1,0 +1,7 @@
+On Risk Parity and the All-Weather Portfolio
+
+Markets cycle through four economic regimes — rising growth, falling growth, rising inflation, falling inflation — and a portfolio that is balanced to survive all four is far more robust than a portfolio that is optimized for the regime we happen to be in today. The mistake most investors make is to extrapolate the current regime indefinitely, sizing into whatever has been working, and discovering only at the regime change that they were never positioned for what comes next.
+
+Within a single security, the same logic applies. Position size should be determined by the volatility and worst-case drawdown of that security, not by your conviction in its narrative. A 100% allocation to a single high-volatility name is a bet that one regime will persist; halving that allocation and holding the rest in cash or a balancing asset is a bet that you do not know which regime is coming.
+
+We do not try to predict the next regime. We try to size every position so that we are not destroyed by the regime we did not predict. The cumulative effect of this discipline is a smoother return stream that compounds steadily, instead of a jagged one that gives back its gains at the worst possible moment.

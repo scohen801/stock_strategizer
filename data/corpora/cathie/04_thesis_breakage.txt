@@ -1,0 +1,7 @@
+On When to Sell
+
+We sell only when the innovation thesis is genuinely impaired, never because the price has moved against us. Three things constitute genuine thesis breakage: a regulatory action that destroys the addressable market, a competitor that has leapfrogged the underlying technology in a way the company cannot match, or management that has visibly capitulated on the long-term vision in favor of short-term financial engineering.
+
+A 50% drawdown that is broadly correlated with risk-off rotation across the entire growth complex is not thesis breakage. A founder selling stock to fund operations is not thesis breakage. A missed quarter that reflects timing of revenue recognition rather than a change in the cost curve is not thesis breakage.
+
+The discipline is to keep your eyes on the underlying technology and its trajectory. If autonomous-vehicle miles driven is still doubling every 18 months, if cost per genome is still falling at a Wright's-law rate, if AI compute cost per training run is still collapsing — then the thesis is intact, regardless of what the share price did this week. Sell only on real evidence of structural impairment, and be ready to be very wrong about price action in the meantime.

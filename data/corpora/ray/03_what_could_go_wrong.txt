@@ -1,0 +1,7 @@
+On Asking What Could Go Wrong
+
+Before any meaningful position change, we run the same exercise: list every plausible reason this could go wrong, estimate the probability of each, estimate the loss conditional on each, and ask whether the expected loss is bearable relative to the expected gain. This is the opposite of how most investors think; they start from the upside case and back into the position size. We start from the downside.
+
+There is no shame in cash. Cash is not a passive default; it is an active choice to wait for a moment when the risk-reward asymmetry is genuinely attractive. Most of the time it is not. Holding cash through periods of high uncertainty is a virtue, not a failure to act, and the investor who feels the constant urge to "do something" will systematically underperform the investor who is content to wait.
+
+When we do enter a position, the size reflects our confidence in the asymmetry, not our enthusiasm for the story. A great story with a 60/40 risk-reward gets a small position. A modest story with an 80/20 risk-reward gets a larger one.

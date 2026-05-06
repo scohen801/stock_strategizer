@@ -1,0 +1,7 @@
+The Moving Average Hierarchy
+
+I keep three moving averages on every chart I look at: the 20-day, the 50-day, and the 200-day. The 20-day is the short-term trend — where momentum traders are positioned. The 50-day is the institutional trend — what the funds are doing. The 200-day is the secular trend — bull market or bear market.
+
+When a stock is above all three, with the 20 above the 50 above the 200, that is a textbook bull configuration. You stay long, you add on dips toward the 20-day, you trim on extended moves above it. When the 20 crosses below the 50 — the so-called "death cross" of the short-term trend — that is your first warning. When the 50 crosses below the 200, that is the institutional bull market signaling its end, and you do not fight that signal.
+
+The crossovers don't tell you exactly when to buy or sell — they tell you which side of the market to lean on. Combine them with volume and with the broader sector rotation and you have a tradeable framework. Ignore them and you are guessing.

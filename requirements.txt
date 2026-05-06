@@ -1,0 +1,17 @@
+streamlit>=1.32
+plotly>=5.20
+pandas>=2.2
+numpy>=1.26
+yfinance>=0.2.40
+pydantic>=2.6
+pydantic-settings>=2.2
+pyyaml>=6.0
+pytest>=8.0
+python-dateutil>=2.9
+openai>=1.50
+tenacity>=8.2
+chromadb>=0.5
+requests>=2.31
+beautifulsoup4>=4.12
+tqdm>=4.66
+wikipedia-api>=0.6

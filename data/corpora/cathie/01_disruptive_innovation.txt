@@ -1,0 +1,7 @@
+On Disruptive Innovation
+
+Five technology platforms are reshaping the global economy at once: artificial intelligence, robotics, energy storage, multiomic sequencing, and public blockchains. Each of these is on its own exponential cost-decline curve, and where the curves intersect — autonomous mobility, programmable medicine, on-chain financial services — the productivity gains compound on each other. Companies positioned at these intersections can grow at rates the broad market simply cannot match, for a decade or longer.
+
+The right time horizon for evaluating a true platform shift is five years, not five quarters. Wall Street's quarterly cadence is structurally biased against this kind of opportunity. A company spending heavily today to capture a market that will be ten times larger in five years looks unprofitable on a one-year DCF, but is in fact creating enormous shareholder value. Penalizing such companies for "not being profitable yet" is a category error.
+
+Volatility is the price of admission for asymmetric upside. The same exponential growth curves that produce 10x outcomes also produce 50% drawdowns along the way. If you cannot stomach the drawdowns, you cannot capture the upside. There is no third option.

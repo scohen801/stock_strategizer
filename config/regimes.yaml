@@ -1,0 +1,34 @@
+# Historical market regimes used in stress-test mode.
+# Each regime has a name, a start/end date, and a short description.
+# Agents are re-run on each window; results displayed as a robustness matrix.
+
+regimes:
+  - name: gfc_crash
+    display: "2008 GFC"
+    start: "2008-01-02"
+    end:   "2009-03-31"
+    description: "Global Financial Crisis — peak-to-trough bear market"
+
+  - name: covid_crash
+    display: "2020 COVID"
+    start: "2020-01-02"
+    end:   "2020-12-31"
+    description: "COVID crash and V-shape recovery"
+
+  - name: selloff_2022
+    display: "2022 Selloff"
+    start: "2022-01-03"
+    end:   "2022-12-30"
+    description: "Rate-hike bear market across tech and growth"
+
+  - name: bull_2017
+    display: "2017 Bull"
+    start: "2017-01-03"
+    end:   "2017-12-29"
+    description: "Low-volatility momentum bull run"
+
+  - name: post_covid_bull
+    display: "2021 Bull"
+    start: "2021-01-04"
+    end:   "2021-12-31"
+    description: "Post-COVID stimulus-driven bull market"
